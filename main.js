@@ -28,7 +28,7 @@ const createElement = (event) => {
   checkbox.addEventListener('change', () => {
     if (checkbox.checked) {
       task.classList.add('completed');
-      alert("Задача " + inputCrearteElement.value + " успешно выполнена!");
+      alert("Задача " + span.innerText + " успешно выполнена!");
     } else {
       task.classList.remove('completed');
     }
